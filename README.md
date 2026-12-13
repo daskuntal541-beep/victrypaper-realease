@@ -6,6 +6,18 @@ use my apk for free wallpapers , generate wallpapers , no fee required , no ads
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/home.jpeg" width="180" alt="Home Screen" />
+  <img src="screenshots/preview%201.jpeg" width="180" alt="Preview 1" />
+  <img src="screenshots/preview%202.jpeg" width="180" alt="Preview 2" />
+  <img src="screenshots/preview%203.jpeg" width="180" alt="Preview 3" />
+  <img src="screenshots/preview%204.jpeg" width="180" alt="Preview 4" />
+</p>
+
+---
+
 ## 🌟 Key Features
 
 * **100% Free & Ad-Free:** Enjoy a clean, distraction-free experience with no banner ads, pop-ups, or paywalls.
@@ -21,7 +33,7 @@ use my apk for free wallpapers , generate wallpapers , no fee required , no ads
 
 Since **Victry Papers** is distributed directly via GitHub Releases, follow these quick steps to install it on your Android device:
 
-1. Go to the [**Releases**](../../releases) section on the right side of this repository.
+1. Go to the [**Releases**](https://github.com) section of this repository.
 2. Under the latest release, download the **`app-release.apk`** file.
 3. Open the downloaded `.apk` file on your Android phone.
 4. If prompted, tap **Settings** and enable **Allow from this source** (Install unknown apps) for your browser or file manager.
@@ -38,3 +50,5 @@ To verify your downloaded APK has not been modified, compare its SHA-256 checksu
 * **Windows (Command Prompt):**
   ```cmd
   certutil -hashfile app-release.apk SHA256
+
+
