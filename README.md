@@ -7,16 +7,22 @@ use my apk for free wallpapers , generate wallpapers , no fee required , no ads
 ---
 
 ## 📸 Screenshots
-
 <p align="center">
-  <img src="screenshots/home.jpeg" width="180" alt="Home Screen" />
-  <img src="screenshots/preview%201.jpeg" width="180" alt="Preview 1" />
-  <img src="screenshots/preview%202.jpeg" width="180" alt="Preview 2" />
-  <img src="screenshots/preview%203.jpeg" width="180" alt="Preview 3" />
-  <img src="screenshots/preview%204.jpeg" width="180" alt="Preview 4" />
+  <img width="160" alt="home" src="https://github.com/user-attachments/assets/8c20b772-5a00-472e-b4c0-550eb107bf1e" />
+  &nbsp;
+  <img width="160" alt="preview 1" src="https://github.com/user-attachments/assets/15bb5e7f-3a1e-4d4b-86ca-31955ff4a070" />
+  &nbsp;
+  <img width="160" alt="preview 2" src="https://github.com/user-attachments/assets/7e11b605-ee5b-4390-a99f-85a82d5e0ae0" />
+  &nbsp;
+  <img width="160" alt="preview 3" src="https://github.com/user-attachments/assets/d58cedad-da2f-48ac-a5a7-f6a38a69c26b" />
+  &nbsp;
+  <img width="160" alt="preview 4" src="https://github.com/user-attachments/assets/fe4bb879-c9a5-4211-9684-6e1fa902d225" />
 </p>
 
----
+
+
+
+
 
 ## 🌟 Key Features
 
