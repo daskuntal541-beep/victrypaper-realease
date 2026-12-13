@@ -39,7 +39,7 @@ use my apk for free wallpapers , generate wallpapers , no fee required , no ads
 
 Since **Victry Papers** is distributed directly via GitHub Releases, follow these quick steps to install it on your Android device:
 
-1. Go to the [**Releases**](https://github.com) section of this repository.
+1. Go to the [**Releases**](https://github.com/daskuntal541-beep/victrypaper-realease/releases/tag/apk) section of this repository.
 2. Under the latest release, download the **`app-release.apk`** file.
 3. Open the downloaded `.apk` file on your Android phone.
 4. If prompted, tap **Settings** and enable **Allow from this source** (Install unknown apps) for your browser or file manager.
